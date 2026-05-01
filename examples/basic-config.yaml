@@ -1,0 +1,10 @@
+# Example configuration for the Project Q&A tool when used inside a composite project.
+
+project_root: "."
+auto_index: true
+extra_patterns:
+  - "*.md"
+  - "*.py"
+  - "*.json"
+  - "*.yaml"
+  - "*.yml"

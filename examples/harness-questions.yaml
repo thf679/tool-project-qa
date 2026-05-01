@@ -1,0 +1,14 @@
+# Example harness-related questions you can ask the Project Q&A Assistant.
+# Run these after indexing the project (which should include HARNESS.md).
+
+questions:
+  - "What is the agent loop and how does it work?"
+  - "How do I set up a recurring task with the loop skill?"
+  - "What are the four memory types and when should I use each?"
+  - "How does the Claude Code harness discover and load skills?"
+  - "What hooks are available and how do I configure them in settings.json?"
+  - "How does context compression work in Claude Code?"
+  - "What is the permission system and how do I reduce permission prompts?"
+  - "How do I initialize a new CLAUDE.md file?"
+  - "What is the difference between a skill and a tool in the framework?"
+  - "How do I install tool skills into Claude Code so they are automatically available?"
