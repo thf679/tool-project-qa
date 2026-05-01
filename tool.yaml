@@ -1,0 +1,21 @@
+schema_version: 1
+name: project-qa
+version: 0.1.0
+description: Answer natural-language questions about a project by indexing documentation, configs, and source files.
+
+entry:
+  module: src
+  class: ProjectQATool
+  cli: src/cli.py
+
+contracts:
+  provides:
+    - name: project_qa
+      schema: schemas/qa-input.json
+      description: Accepts a question and returns a concise, sourced answer.
+    - name: claude:skill
+      manifest: SKILL.md
+
+runtime:
+  min_python: "3.10"
+  dependencies: []

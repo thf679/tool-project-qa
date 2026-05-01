@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProjectQAInput",
+  "type": "object",
+  "required": ["question"],
+  "properties": {
+    "question": {
+      "type": "string",
+      "description": "The user's natural-language question about the project."
+    },
+    "project_root": {
+      "type": "string",
+      "description": "Path to the project directory to index and query. Defaults to the current working directory."
+    },
+    "top_k": {
+      "type": "integer",
+      "default": 5,
+      "description": "Number of relevant passages to retrieve."
+    },
+    "index_path": {
+      "type": "string",
+      "description": "Path to a pre-built exported index JSON. If provided, live indexing is skipped."
+    }
+  }
+}
